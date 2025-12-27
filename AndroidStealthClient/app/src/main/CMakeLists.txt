@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18.1)
+project("systemoptimizer")
+add_library(systemoptimizer SHARED native-lib.cpp)
+find_library(log-lib log)
+target_link_libraries(systemoptimizer ${log-lib} dl)
